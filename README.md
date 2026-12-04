@@ -58,3 +58,7 @@ The schemes are generated from the palette in `tools/generate.py`. After you edi
 python3 tools/generate.py --report   # writes the .colors files and prints text contrast per group
 python3 tools/preview.py             # redraws preview.png (needs Pillow)
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
