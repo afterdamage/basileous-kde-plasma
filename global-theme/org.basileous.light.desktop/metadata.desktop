@@ -1,0 +1,13 @@
+[Desktop Entry]
+Comment=Basileous Light: stain, blood and gold. Colours, Breeze style and a Basileous splash.
+Name=Basileous Light
+Type=Service
+X-KDE-PluginInfo-Author=Vasil Vasilev
+X-KDE-PluginInfo-Category=
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-Name=org.basileous.light.desktop
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Website=https://basileous.com
+X-KDE-ServiceTypes=Plasma/LookAndFeel
+X-Plasma-APIVersion=2
+X-Plasma-MainScript=defaults

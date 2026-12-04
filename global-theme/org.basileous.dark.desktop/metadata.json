@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Vasil Vasilev"
+            }
+        ],
+        "Category": "",
+        "Description": "Basileous Dark: stain, blood and gold. Colours, Breeze style and a Basileous splash.",
+        "Id": "org.basileous.dark.desktop",
+        "License": "MIT",
+        "Name": "Basileous Dark",
+        "Version": "1.0",
+        "Website": "https://basileous.com"
+    },
+    "X-Plasma-APIVersion": "2"
+}

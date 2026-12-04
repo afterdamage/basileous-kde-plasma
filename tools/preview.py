@@ -66,8 +66,9 @@ def window(name, pal):
     return img
 
 
-out = Image.new("RGB", (W * 2 + 24, H + 24), "#808080")
-out.paste(window("Dark", DARK), (8, 12))
-out.paste(window("Light", LIGHT), (W + 16, 12))
-out.save(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "preview.png"))
-print("ok")
+if __name__ == "__main__":
+    out = Image.new("RGB", (W * 2 + 24, H + 24), "#808080")
+    out.paste(window("Dark", DARK), (8, 12))
+    out.paste(window("Light", LIGHT), (W + 16, 12))
+    out.save(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "preview.png"))
+    print("ok")
